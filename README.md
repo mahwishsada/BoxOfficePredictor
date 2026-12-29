@@ -43,3 +43,10 @@ The model uses a seeded random 70/30 train/test split. Mean absolute error
 are average absolute errors on the held-out sample, **not** calibrated
 prediction intervals or guarantees. The historical data, nominal dollars,
 small feature set, and title-based sequel rule all limit the estimates.
+
+## License
+
+The project code, notebook, tests, and documentation are licensed under the
+MIT License; see `LICENSE`. The included `movies.csv` is excluded from that
+license and remains subject to the dataset's own rights and the upload
+permission obtained for this project.
